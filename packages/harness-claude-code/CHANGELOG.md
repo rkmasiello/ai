@@ -1,5 +1,11 @@
 # @ai-sdk/harness-claude-code
 
+## 1.0.201
+
+### Patch Changes
+
+- 4bd3cb2: fix(harness-claude-code): preserve selected `AskUserQuestion` options when an answer also includes free-form text by sending the text as per-question notes
+
 ## 1.0.200
 
 ### Patch Changes
